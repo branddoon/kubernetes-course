@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: PersistentVolume
+metadata:
+  name: nas-pv
+spec:
+  capacity:
+    storage: 5Gi
+  accessModes:
+    - ReadWriteMany        # Multiple pods
+  nfs:
+    server: 172.26.25.56    # IP
+    path: /srv/nas
+  persistentVolumeReclaimPolicy: Retain
