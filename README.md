@@ -62,3 +62,8 @@ kubectl logs <pod-name>
 ```bash
 minikube start
 ```
+
+
+
+
+
